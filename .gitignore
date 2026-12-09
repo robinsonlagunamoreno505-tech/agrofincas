@@ -1,0 +1,7 @@
+# Archivo de conexión a la base de datos (tiene usuario y contraseña)
+php/conexion.php
+
+# Archivos de configuración y temporales
+.env
+*.log
+.vscode/
